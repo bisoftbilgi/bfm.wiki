@@ -6,3 +6,13 @@ sequenceDiagram
     end
 ```
 [Code segment](https://github.com/bisoftbilgi/bfm/blob/98f5b17a168f3b2cb67cb2a08879205555da7a5d/src/main/java/com/bisoft/bfm/scheduler/ClusterCheckScheduler.java#L84)
+
+```mermaid
+sequenceDiagram
+    BFM Master-> BFM Standby: Am I master BFM?
+    loop Every 1 seconds
+        BFM Master-->BFM Standby: Pair Status
+    end
+```
+
+[Code Segment](https://github.com/bisoftbilgi/bfm/blob/98f5b17a168f3b2cb67cb2a08879205555da7a5d/src/main/java/com/bisoft/bfm/scheduler/ClusterCheckScheduler.java#L43)
