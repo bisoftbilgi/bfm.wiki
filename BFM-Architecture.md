@@ -10,7 +10,7 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     BFM Master-> BFM Standby: Am I master BFM?
-    loop Every 1 seconds
+    loop Every 11 seconds
         BFM Master-->BFM Standby: Pair Status
     end
 ```
