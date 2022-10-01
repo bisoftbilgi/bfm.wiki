@@ -13,9 +13,9 @@ BFM Instance
 
 Minipg
 * It performs any operating system level actions sent by the BFM such as
-** Service start-stop operations
-** Rewind operations
-** VIP operations
+* * Service start-stop operations
+* * Rewind operations
+* * VIP operations
 * Runs a separate service on all PostgreSQL servers.
 
 
