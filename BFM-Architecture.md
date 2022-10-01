@@ -1,7 +1,8 @@
 ```mermaid
 sequenceDiagram
     BFM Watchdog-> Minipg Service: Is PostgreSQL alive?
-    loop Every 11 seconds
+    loop Every 5 seconds
         BFM Watchdog-->Minipg Service: Service is running with PID xxxx!
     end
 ```
+[Code segment](https://github.com/bisoftbilgi/bfm/blob/98f5b17a168f3b2cb67cb2a08879205555da7a5d/src/main/java/com/bisoft/bfm/scheduler/ClusterCheckScheduler.java#L84)
